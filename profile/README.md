@@ -20,5 +20,7 @@ Deployment supports SharePoint On-Premises, including connected and air-gapped e
 
 * [NITRO Studio: Microsoft 365 workflow automation consultation](https://marketplace.microsoft.com/en-us/product/saas/crowcanyonsystemsinc1772249801093.workflow_automation_m365_sharepoint_nitro_studio?ocid=github&utm_source=github&utm_medium=org-readme&utm_campaign=nitro-studio)
 * [NITRO Studio: workflow automation consultation for GCC](https://marketplace.microsoft.com/en-us/product/saas/crowcanyonsystemsinc1772249801093.gcc_workflow_automation_m365_sharepoint_nitro?ocid=github&utm_source=github&utm_medium=org-readme&utm_campaign=nitro-studio-gcc)
+* [NITRO Help Desk for IT](https://marketplace.microsoft.com/en-us/product/crowcanyonsystemsinc1772249801093.nitro_help_desk_for_it?ocid=github&utm_source=github&utm_medium=org-readme&utm_campaign=nitro-help-desk-it)
+* [NITRO Help Desk for HR](https://marketplace.microsoft.com/en-us/product/saas/crowcanyonsystemsinc1772249801093.nitro_help_desk_for_hr?ocid=github&utm_source=github&utm_medium=org-readme&utm_campaign=nitro-help-desk-hr)
 
 [All applications](https://www.crowcanyon.com/applications/?utm_source=github&utm_medium=org-readme&utm_campaign=github-profile) · [Request a demo](https://www.crowcanyon.com/request-a-demo/?utm_source=github&utm_medium=org-readme&utm_campaign=github-profile) · [Security](https://security.crowcanyon.com/)
